@@ -1,17 +1,15 @@
 # Importing the project
 ### Gradle
-```
+```md
 repositories {
-    maven("https://jitpack.io")
+    maven("https://dev.freeloli.com/releases")
 }
-```
-```
-dependencies {
-    implementation("com.squareup.retrofit2:retrofit:2.9.0")
-    implementation("com.github.DrZoddiak:KSON5e:0.15")
-}
-```
 
+
+dependencies {
+    implementation("dev.divinegenesis:Kson5e:VERSION")
+}
+```
 # Using the project
 
 ### Start by creating the service
